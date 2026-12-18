@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hook e body SOGNO · Il Codice di Fuga · gennaio 2027</title>
+<style>
+  :root{
+    --ink:#14171c; --muted:#5b6472; --line:#e4e7ec; --soft:#f6f7f9;
+    --green:#00a862; --green-soft:#e6f7ef; --amber:#b86e00; --amber-soft:#fff4e0;
+    --blue:#2f5fd0; --blue-soft:#eaf0fd;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;font-size:20px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:860px;margin:0 auto;padding:48px 24px 120px}
+  h1{font-size:2.2rem;line-height:1.15;margin:0 0 .3em;letter-spacing:-.02em}
+  h2{font-size:1.6rem;margin:2.6em 0 .6em;padding-top:1em;border-top:3px solid var(--ink);letter-spacing:-.01em}
+  h3{font-size:1.15rem;margin:1.8em 0 .6em;color:var(--green);text-transform:uppercase;letter-spacing:.06em}
+  .sub{color:var(--muted);font-size:1.05rem;margin:0 0 1.6em}
+  nav{background:var(--soft);border-radius:14px;padding:18px 22px;margin:0 0 2em}
+  nav a{color:var(--ink);text-decoration:none;display:block;padding:4px 0;font-weight:600}
+  nav a:hover{color:var(--green)}
+  .note{background:var(--amber-soft);border-left:5px solid var(--amber);border-radius:10px;padding:20px 24px;margin:1em 0}
+  .note p{margin:.5em 0}
+  .note b{color:#7a4800}
+  .card{border:1px solid var(--line);border-radius:16px;padding:22px 26px;margin:18px 0;box-shadow:0 4px 18px rgba(20,23,28,.04)}
+  .card .num{display:inline-block;background:var(--ink);color:#fff;font-weight:800;border-radius:8px;padding:2px 11px;margin-right:8px;font-size:.95rem}
+  .card .title{font-weight:800;font-size:1.15rem}
+  .tag{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-left:6px;vertical-align:middle}
+  .tag.eta{background:var(--blue-soft);color:var(--blue)}
+  .tag.meta{background:var(--amber-soft);color:var(--amber)}
+  .say{font-size:1.3rem;line-height:1.5;font-weight:600;margin:14px 0;padding:14px 18px;background:var(--green-soft);border-radius:12px}
+  .row{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;margin:6px 0;font-size:1rem}
+  .row .k{color:var(--muted);font-weight:700;text-transform:uppercase;font-size:.8rem;letter-spacing:.06em;padding-top:4px}
+  .screen{font-weight:800}
+  .body{border:1px solid var(--line);border-radius:18px;padding:28px 32px;margin:26px 0}
+  .body .meta{color:var(--muted);font-size:.98rem;margin:.2em 0 1.2em}
+  .tp p{font-size:1.35rem;line-height:1.65;margin:0 0 1em}
+  .pt{border:1px dashed #c9ced6;border-radius:14px;padding:20px 24px;margin:18px 0;white-space:pre-line;font-size:1.08rem}
+  table{border-collapse:collapse;width:100%;font-size:1rem;margin:1em 0}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+  th{background:var(--soft)}
+  .small{font-size:.92rem;color:var(--muted)}
+  @media(max-width:640px){body{font-size:18px}.row{grid-template-columns:1fr}.tp p{font-size:1.2rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Hook e body SOGNO</h1>
+<p class="sub">Il Codice di Fuga · Core · edizione gennaio 2027 (serate 11-14 gennaio, 21:00 su Zoom) · scritto il 16/12/2026 per le campagne dal 27/12</p>
+
+<nav>
+  <a href="#nota">0 · Perché questi angoli e come accoppiarli</a>
+  <a href="#hook">1 · Quindici hook sul sogno</a>
+  <a href="#body">2 · Quattro body nuovi (teleprompter)</a>
+  <a href="#pt">3 · Sei primary text per Meta</a>
+</nav>
+
+<!-- ============ NOTA ============ -->
+<h2 id="nota">0 · Perché questi angoli dovrebbero abbassare il costo per lead</h2>
+<div class="note">
+  <p><b>1. Pubblico più largo.</b> Le creative attuali parlano quasi tutte di dolore (domenica sera, capo, cartellino, AI). Funzionano, ma Meta le fa girare su chi è già arrabbiato col lavoro, che è un bacino piccolo e caro. Il sogno (tempo, luogo, guadagno che dipende da te) piace anche a chi oggi sta "abbastanza bene": il bacino si allarga e il costo per mille scende.</p>
+  <p><b>2. Il primo fotogramma ferma il pollice.</b> Mare, surf, aeroporto, terrazza: in mezzo a un feed di gente che parla in camera in casa, un'immagine aperta e luminosa fa salire il thumb-stop. È lì che si guadagna di più sul costo per lead.</p>
+  <p><b>3. Message match con la landing.</b> La pagina di oggi apre su "indipendenza economica" e ha la sezione "Dall'altra parte". Chi arriva da un hook sul sogno trova la stessa promessa sopra la piega: la pagina converte di più, e questo abbassa il costo per lead quanto un CPM più basso.</p>
+  <p><b>4. Perché i lead restano "abbastanza educati".</b> Ogni pezzo ancora il sogno a tre cose concrete: persone vere della landing (Matteo, Alessandra, Antonio, Enrico, Fabio, Silvia), un lavoro vero (parli con chi ha già chiesto informazioni) e la frase "si costruisce la sera, accanto al lavoro che hai". Questo tiene fuori chi cerca soldi facili senza spegnere il desiderio.</p>
+  <p><b>Come accoppiarli ai body già girati.</b> Hook sul sogno + body sul dolore funziona come contrasto ("ecco dove puoi arrivare, ecco cosa ti tiene fermo"), ma serve una frase ponte di due secondi, da registrare una volta sola:</p>
+  <table>
+    <tr><th>Body già girato</th><th>Hook più adatti</th><th>Frase ponte</th></tr>
+    <tr><td>Non è pigrizia</td><td>4, 5, 7, 10, 11, 12</td><td>"Ti sembra lontano? Non è un problema di carattere. Ascolta."</td></tr>
+    <tr><td>Il prezzo della tua ora</td><td>1, 2, 3, 6</td><td>"E per arrivarci, il primo passo è un conto."</td></tr>
+    <tr><td>L'AI ha già iniziato</td><td>sconsigliato</td><td>Registro troppo diverso: il sogno e la paura si annullano.</td></tr>
+    <tr><td>C-F1 / C-F2 (filtro età)</td><td>2, 6, 9</td><td>Nessuna: il filtro è già nell'hook, si salta il filtro del body in montaggio.</td></tr>
+  </table>
+  <p><b>Test consigliato.</b> Partire con un hook per angolo (per esempio 2, 4, 8, 10, 14) sul body che oggi ha il costo per lead più basso, 48-72 ore, poi tenere i due migliori e provarli sui body nuovi. Metrica vera: lead che si presentano in aula, non solo costo per lead.</p>
+  <p><b>Attenzione Meta (hook 13 e 15, body 4).</b> Le cifre di guadagno degli studenti in un annuncio possono essere bocciate come "promessa di guadagno", soprattutto se la campagna è in categoria speciale Impiego. Per ognuno c'è una variante senza cifre: se Meta rifiuta, usare quella.</p>
+  <p><b>Fabio.</b> Sulla landing ha trent'anni e oggi vive a Madrid; nella creativa C-F8 ne ha ventiquattro. Qui ho usato la versione della landing. <b>[da verificare con Sam]</b> quale sia quella giusta, e allineare C-F8.</p>
+</div>
+
+<!-- ============ HOOK ============ -->
+<h2 id="hook">1 · Quindici hook sul sogno</h2>
+<p class="small">Primi 3-5 secondi. Sguardo in camera dal primo fotogramma. Il bollino azzurro segna gli hook con filtro età (sono quattro: 2, 6, 9, 14).</p>
+
+<h3>A · Indipendenza economica</h3>
+
+<div class="card">
+  <span class="num">1</span><span class="title">Il prossimo aumento</span>
+  <div class="say">"Il tuo prossimo aumento lo decide una riunione a cui non sei invitato. Il mio lo decido io."</div>
+  <div class="row"><div class="k">Cosa si vede</div><div>Terrazza a Tenerife, mattina, portatile aperto sul tavolo e mare dietro. Sam si siede e parla.</div></div>
+  <div class="row"><div class="k">Testo a schermo</div><div class="screen">Chi decide quanto guadagni?</div></div>
+</div>
+
+<div class="card">
+  <span class="num">2</span><span class="title">Pagato per quello che porti</span><span class="tag eta">filtro età</span>
+  <div class="say">"Se hai tra i venticinque e i quarantacinque anni, rispondi di getto: quanto guadagneresti se ti pagassero per quello che porti, e non per le ore in cui risulti presente?"</div>
+  <div class="row"><div class="k">Cosa si vede</div><div>Scrivania, Sam frontale. Appena dice "ore in cui risulti presente" stacco di un secondo su un cartellino che timbra.</div></div>
+  <div class="row"><div class="k">Testo a schermo</div><div class="screen">25-45 anni · Pagato per quello che porti?</div></div>
+</div>
+
+<div class="card">
+  <span class="num">3</span><span class="title">Non vuol dire diventare ricco</span>
+  <div class="say">"Indipendenza economica non vuol dire diventare ricco. Vuol dire che quello che guadagni, finalmente, dipende da te."</div>
+  <div class="row"><div class="k">Cosa si vede</div><div>Sam che cammina sul lungomare a Tenerife, camera a mano, luce calda.</div></div>
+  <div class="row"><div class="k">Testo a schermo</div><div class="screen">Indipendenza economica ≠ diventare ricco</div></div>
+</div>
+
+<h3>B · Tempo e orari</h3>
+
+<div class="card">
+  <span class="num">4</span><span class="title">Mercoledì, ore dieci</span>
+  <div class="say">"Mercoledì mattina, ore dieci. Io sono in acqua. E non ho dovuto chiedere il permesso a nessuno."</div>
+  <div class="row"><div class="k">Cosa si vede</div><div>Sam in acqua con la tavola da surf, seduto in attesa dell'onda, parla in camera (action cam). Poi stacco su di lui che esce dall'acqua.</div></div>
+  <div class="row"><div class="k">Testo a schermo</div><div class="screen">Mercoledì, 10:00. Nessun permesso.</div></div>
+</div>
+
+<div class="card">
+  <span class="num">5</span><span class="title">L'ultima volta</span>
+  <div class="say">"Quand'è stata l'ultima volta che hai deciso tu a che ora cominciare la giornata?"</div>
+  <div class="row"><div class="k">Cosa si vede</div><div>Primo piano di una sveglia sul comodino che suona; una mano la spegne. Stacco su Sam a colazione, calmo, in terrazza.</div></div>
+  <div class="row"><div class="k">Testo a schermo</div><div class="screen">Chi decide quando comincia la tua giornata?</div></div>
+</div>
+
+<div class="card">
+  <span class="num">6</span><span class="title">Trent'anni e gli orari di un altro</span><span class="tag eta">filtro età</span>
+  <div class="say">"Hai trent'anni, o quaranta, e i tuoi orari li decide ancora qualcun altro? Allora hai davanti la parte più lunga della tua vita lavorativa. Sei in tempo per riprendertela."</div>
+  <div class="row"><div class="k">Cosa si vede</div><div>Sam frontale in studio, sfondo a listelli, camera fissa. Tono asciutto.</div></div>
+  <div class="row"><div class="k">Testo a schermo</div><div class="screen">30-40 anni? I tuoi orari sono di qualcun altro.</div></div>
+</div>
+
+<h3>C · Viaggiare, lavorare da dove vuoi</h3>
+
+<div class="card">
+  <span class="num">7</span><span class="title">Nessun modulo da firmare</span>
+  <div class="say">"Questa settimana lavoro da qui. La prossima da casa. E nessuno mi ha dovuto firmare un modulo."</div>
+  <div class="row"><div class="k">Cosa si vede</div><div>Aeroporto: Sam con lo zaino al gate, portatile sotto il braccio, il tabellone delle partenze dietro.</div></div>
+  <div class="row"><div class="k">Testo a schermo</div><div class="screen">Ufficio: dove vuoi tu.</div></div>
+</div>
+
+<div class="card">
+  <span class="num">8</span><span class="title">Lo zaino</span>
+  <div class="say">"Nel duemilaventisei ho lavorato anche dalle Maldive. Non te lo dico per farti invidia: te lo dico perché questo lavoro sta in uno zaino."</div>
+  <div class="row"><div class="k">Cosa si vede</div><div>Girato delle Maldive (barca o pontile, acqua turchese), Sam col portatile. Poi stacco sullo zaino che si chiude.</div></div>
+  <div class="row"><div class="k">Testo a schermo</div><div class="screen">Un computer. Una connessione. Basta.</div></div>
+</div>
+
+<div class="card">
+  <span class="num">9</span><span class="title">Trenta secondi, se hai tra i venticinque e i quarantacinque</span><span class="tag eta">filtro età</span>
+  <div class="say">"Se sei vicino alla pensione, scorri pure. Se hai tra i venticinque e i quarantacinque anni e sogni di lavorare da dove vuoi, dammi trenta secondi."</div>
+  <div class="row"><div class="k">Cosa si vede</div><div>Sam su una barca o sul pontile, vento, mare aperto. Camera stabile, voce chiara.</div></div>
+  <div class="row"><div class="k">Testo a schermo</div><div class="screen">25-45 anni · Lavorare da dove vuoi</div></div>
+</div>
+
+<h3>D · Cartellino contro vita</h3>
+
+<div class="card">
+  <span class="num">10</span><span class="title">In mezzo c'è la tua vita</span>
+  <div class="say">"Timbri alle otto. Timbri alle cinque. In mezzo c'è la tua vita. Ed è l'unica che hai."</div>
+  <div class="row"><div class="k">Cosa si vede</div><div>Schermo diviso: a sinistra un cartellino che timbra in un corridoio grigio, a destra Sam che entra in acqua con la tavola. Sulla terza frase resta solo la parte destra.</div></div>
+  <div class="row"><div class="k">Testo a schermo</div><div class="screen">08:00 → 17:00. E la tua vita?</div></div>
+</div>
+
+<div class="card">
+  <span class="num">11</span><span class="title">Due settimane d'agosto</span>
+  <div class="say">"Due settimane. Tanto dura il sogno, ogni anno. Ad agosto. Se te le approvano."</div>
+  <div class="row"><div class="k">Cosa si vede</div><div>Telefono in mano con lo sfondo di una spiaggia; il pollice scorre e compare il calendario aziendale delle ferie. Poi Sam frontale.</div></div>
+  <div class="row"><div class="k">Testo a schermo</div><div class="screen">Il sogno: 2 settimane l'anno. Da approvare.</div></div>
+</div>
+
+<div class="card">
+  <span class="num">12</span><span class="title">Stessa sveglia, una differenza</span>
+  <div class="say">"Stessa sveglia. Stesse ore di lavoro. Una differenza sola: uno chiede il permesso, l'altro no."</div>
+  <div class="row"><div class="k">Cosa si vede</div><div>Schermo diviso: a sinistra un impiegato in coda al tornello dell'ufficio, a destra Sam alla scrivania di casa con la finestra sul mare. Stesso orologio in alto, 08:00.</div></div>
+  <div class="row"><div class="k">Testo a schermo</div><div class="screen">Stesso lavoro. Chi decide è diverso.</div></div>
+</div>
+
+<h3>E · Prova sociale con i risultati</h3>
+
+<div class="card">
+  <span class="num">13</span><span class="title">Matteo, ex cuoco</span><span class="tag meta">rischio Meta</span>
+  <div class="say">"Matteo faceva il cuoco e ha sei figli. Oggi guadagna più di cinquemila euro al mese, lavorando da casa."</div>
+  <div class="row"><div class="k">Cosa si vede</div><div>Una cucina di ristorante a fine servizio, luci basse; stacco su Sam frontale.</div></div>
+  <div class="row"><div class="k">Testo a schermo</div><div class="screen">Ex cuoco · 6 figli · oggi lavora da casa</div></div>
+  <div class="row"><div class="k">Variante senza cifre</div><div>"Matteo faceva il cuoco e ha sei figli. Oggi guadagna in un mese quello che prima faceva in sei, lavorando da casa." <span class="small">(è la sua frase sulla landing; se Meta boccia anche questa: "Oggi lavora da casa, e non ha mai messo a rischio la sua famiglia.")</span></div></div>
+</div>
+
+<div class="card">
+  <span class="num">14</span><span class="title">Fabio, trent'anni, turni serali</span><span class="tag eta">filtro età</span>
+  <div class="say">"Fabio a trent'anni faceva il cameriere. Turni serali, weekend bruciati. Oggi vive e lavora a Madrid."</div>
+  <div class="row"><div class="k">Cosa si vede</div><div>Sala di ristorante con le sedie sui tavoli; stacco su una strada di Madrid (girato di repertorio o stock); poi Sam frontale.</div></div>
+  <div class="row"><div class="k">Testo a schermo</div><div class="screen">Ex cameriere, 30 anni → oggi a Madrid</div></div>
+  <div class="row"><div class="k">Nota</div><div>Il filtro età è dentro la storia: trent'anni dice a chi parli senza escludere nessuno a voce. Età di Fabio <b>[da verificare con Sam]</b>, vedi nota in cima.</div></div>
+</div>
+
+<div class="card">
+  <span class="num">15</span><span class="title">Alessandra, mamma di due</span><span class="tag meta">rischio Meta</span>
+  <div class="say">"Alessandra ha due figlie e non voleva scegliere tra loro e un lavoro. Oggi guadagna più di quattromila euro al mese, part-time."</div>
+  <div class="row"><div class="k">Cosa si vede</div><div>Tavolo di cucina con un portatile aperto e i quaderni di scuola accanto; stacco su Sam frontale.</div></div>
+  <div class="row"><div class="k">Testo a schermo</div><div class="screen">Mamma di 2 · part-time · i suoi orari</div></div>
+  <div class="row"><div class="k">Variante senza cifre</div><div>"Alessandra ha due figlie e non voleva scegliere tra loro e un lavoro. Oggi lavora part-time, coi suoi orari, e guadagna più di prima."<span class="small"> ["più di prima" da verificare con Sam]</span></div></div>
+</div>
+
+<!-- ============ BODY ============ -->
+<h2 id="body">2 · Quattro body nuovi sul sogno</h2>
+<p class="small">Pronti da teleprompter. Ognuno tra i 60 e i 75 secondi letto con calma. Vanno bene da soli (hanno già il loro hook in apertura) oppure con uno degli hook sopra al posto della prima frase.</p>
+
+<div class="body">
+  <span class="num" style="display:inline-block;background:#14171c;color:#fff;font-weight:800;border-radius:8px;padding:2px 11px;margin-right:8px">S1</span><span class="title" style="font-weight:800;font-size:1.25rem">Il prossimo aumento te lo dai tu</span>
+  <p class="meta">Angolo: indipendenza economica. Hook abbinabili: 1, 2, 3. Dove registrarlo: terrazza o studio a Tenerife.</p>
+  <div class="tp">
+    <p>Ti faccio una domanda, e rispondi di getto. Il tuo prossimo aumento, chi lo decide?</p>
+    <p>Ecco. Non tu. Lo decide una riunione a cui non sei invitato, un budget che non hai mai visto, un capo che magari nemmeno sa bene cosa fai.</p>
+    <p>Sono Samuel Pozzoli, ho fondato Sales Consulting, e in sei anni ho visto più di tremila persone farsi questa stessa domanda. Quasi tutte, all'inizio, pensavano che indipendenza economica volesse dire diventare ricchi. E invece vuol dire una cosa molto più semplice: che quello che guadagni segue quello che porti, e non le ore in cui risulti presente.</p>
+    <p>E guarda, non serve mollare tutto domattina. Si comincia la sera, qualche ora a settimana, accanto al lavoro che hai. Una competenza vera: parli con persone che hanno già chiesto informazioni a un'azienda, e le aiuti a capire se quel servizio fa per loro. Il fisso lo lasci dopo, se lo vuoi, coi numeri in mano.</p>
+    <p>Come si fa, passo dopo passo, te lo mostro dall'undici al quattordici gennaio, in quattro serate live e gratuite: Il Codice di Fuga.</p>
+    <p>Il prossimo aumento, stavolta, decidilo tu. Il link è qui sotto.</p>
+  </div>
+  <div class="row"><div class="k">Testo a schermo</div><div class="screen">Il prossimo aumento te lo dai tu.</div></div>
+</div>
+
+<div class="body">
+  <span class="num" style="display:inline-block;background:#14171c;color:#fff;font-weight:800;border-radius:8px;padding:2px 11px;margin-right:8px">S2</span><span class="title" style="font-weight:800;font-size:1.25rem">Sta tutto in uno zaino</span>
+  <p class="meta">Angolo: viaggiare, lavorare da dove vuoi. Hook abbinabili: 4, 7, 8, 9. Dove registrarlo: Tenerife, appena uscito dall'acqua o in terrazza (la prima frase va adattata al giorno in cui si gira).</p>
+  <div class="tp">
+    <p>Questo video lo sto registrando a Tenerife, che è dove vivo. Stamattina sono stato in acqua col surf, e adesso lavoro.</p>
+    <p>Lo so cosa stai pensando: eccone un altro col mare dietro. Fai bene a diffidare. Quindi ti dico come funziona davvero.</p>
+    <p>Mi chiamo Samuel Pozzoli e ho fondato Sales Consulting. Ogni anno lavoro da paesi diversi, nel duemilaventisei anche dalle Maldive. E non perché sono speciale. Perché il lavoro che faccio, e che insegno, sta in uno zaino: un computer, una connessione, e persone con cui parlare che hanno già chiesto informazioni.</p>
+    <p>Niente magazzino, niente soldi tuoi da rischiare, niente ufficio dove timbrare.</p>
+    <p>Non ti dico che ci arrivi in un mese, sia chiaro. Ti dico che si costruisce la sera, accanto al lavoro che hai. E che in sei anni l'hanno fatto più di tremila persone, partendo da posti normali: cucine, uffici, turni serali.</p>
+    <p>Dall'undici al quattordici gennaio ti mostro la strada, in quattro serate live e gratuite: Il Codice di Fuga.</p>
+    <p>Lo zaino lo prepari dopo. Prima iscriviti, il link è qui sotto.</p>
+  </div>
+  <div class="row"><div class="k">Testo a schermo</div><div class="screen">Un computer. Una connessione. Da dove vuoi.</div></div>
+</div>
+
+<div class="body">
+  <span class="num" style="display:inline-block;background:#14171c;color:#fff;font-weight:800;border-radius:8px;padding:2px 11px;margin-right:8px">S3</span><span class="title" style="font-weight:800;font-size:1.25rem">Il sogno dura due settimane</span><span class="tag eta">filtro età soft</span>
+  <p class="meta">Angolo: cartellino contro vita, tempo. Hook abbinabili: 5, 10, 11, 12. Dove registrarlo: studio a Tenerife, camera fissa.</p>
+  <div class="tp">
+    <p>Due settimane. Tanto dura il sogno, ogni anno. Ad agosto, se te le approvano.</p>
+    <p>Poi torni, timbri, e il mare diventa lo sfondo del telefono.</p>
+    <p>Se sei vicino alla pensione, questo video non è per te. Parlo a chi ha ancora davanti la parte più lunga della sua vita lavorativa, e non ha voglia di passarla aspettando agosto.</p>
+    <p>Sono Samuel Pozzoli, ho fondato Sales Consulting. E ti dico una cosa che ho capito sulla mia pelle: il tempo libero non te lo danno le ferie. Te lo dà una competenza che puoi portarti dove vuoi.</p>
+    <p>Io lavoro da Tenerife, e ogni anno da paesi diversi. Ma la cosa che conta davvero non è il posto. È il mercoledì mattina libero senza chiedere niente a nessuno. È sapere che se lavori meglio, guadagni di più.</p>
+    <p>E si parte la sera, accanto al lavoro che hai. Nessun salto nel vuoto.</p>
+    <p>Dall'undici al quattordici gennaio, in quattro serate live e gratuite, Il Codice di Fuga, ti mostro com'è fatta questa strada, passo dopo passo, con i numeri.</p>
+    <p>Il prossimo agosto, magari, non lo aspetti. Iscriviti qui sotto, è gratis.</p>
+  </div>
+  <div class="row"><div class="k">Testo a schermo</div><div class="screen">Il sogno non può durare 2 settimane l'anno.</div></div>
+</div>
+
+<div class="body">
+  <span class="num" style="display:inline-block;background:#14171c;color:#fff;font-weight:800;border-radius:8px;padding:2px 11px;margin-right:8px">S4</span><span class="title" style="font-weight:800;font-size:1.25rem">Partivano da dove sei tu</span><span class="tag meta">rischio Meta</span>
+  <p class="meta">Angolo: prova sociale con i risultati (storie e cifre identiche alla landing). Hook abbinabili: 13, 14, 15. Dove registrarlo: studio, camera fissa; durante i tre casi, foto o nome in sovrimpressione.</p>
+  <div class="tp">
+    <p>Un cuoco con sei figli. Una mamma con due bambine. Un cameriere di trent'anni con i turni serali.</p>
+    <p>Sembra l'inizio di una barzelletta. E invece sono tre persone vere, passate da qui.</p>
+    <p>Sono Samuel Pozzoli, ho fondato Sales Consulting, e in sei anni abbiamo formato più di tremila persone. Te ne racconto tre.</p>
+    <p>Matteo faceva il cuoco. I primi mesi ha continuato a farlo, e costruiva nei pomeriggi liberi. Oggi supera i cinquemila euro al mese, lavorando da casa.</p>
+    <p>Alessandra non voleva scegliere tra le sue figlie e un lavoro. Oggi guadagna più di quattromila euro al mese, part-time, coi suoi orari.</p>
+    <p>Fabio stava per accettare l'ennesimo turno di sera. Oggi vive e lavora a Madrid.</p>
+    <p>Non sono la regola, e i loro numeri non te li prometto: dipendono da impegno, tempo e punto di partenza. Ma nessuno dei tre aveva un talento speciale o soldi da parte. Avevano una strada, e qualcuno accanto.</p>
+    <p>Quella strada te la mostro dall'undici al quattordici gennaio, in quattro serate live e gratuite: Il Codice di Fuga.</p>
+    <p>Le loro storie le trovi anche sulla pagina. Iscriviti qui sotto, è gratis.</p>
+  </div>
+  <div class="row"><div class="k">Testo a schermo</div><div class="screen">Partivano da un lavoro come il tuo.</div></div>
+  <div class="row"><div class="k">Variante senza cifre</div><div>Matteo: "Oggi guadagna in un mese quello che prima faceva in sei, lavorando da casa." · Alessandra: "Oggi lavora part-time, coi suoi orari, e non ha dovuto scegliere." Da registrare in due versioni, così se Meta boccia si sostituisce in montaggio.</div></div>
+</div>
+
+<!-- ============ PRIMARY TEXT ============ -->
+<h2 id="pt">3 · Sei primary text per Meta</h2>
+<p class="small">Testo sopra l'annuncio. Brevi, emoji poche. Abbinamento suggerito tra parentesi.</p>
+
+<div class="card"><span class="num">P1</span><span class="title">Il prossimo aumento</span> <span class="small">(con hook 1-3, body S1)</span>
+<div class="pt">Il tuo prossimo aumento lo decide una riunione a cui non sei invitato.
+
+E se quello che guadagni seguisse quello che porti, e non le ore in cui risulti presente? 💡
+
+Il Codice di Fuga: 4 serate live e gratuite su Zoom, dall'11 al 14 gennaio alle 21:00. Ti mostro come si costruisce, la sera, accanto al lavoro che hai.
+
+👉 Posti limitati: iscriviti dal link.</div></div>
+
+<div class="card"><span class="num">P2</span><span class="title">Sta in uno zaino</span> <span class="small">(con hook 7-9, body S2)</span>
+<div class="pt">Vivo a Tenerife e ogni anno lavoro da paesi diversi. 🌊
+
+Non perché sono speciale. Perché questo lavoro sta in uno zaino: un computer, una connessione, e persone che hanno già chiesto informazioni.
+
+Niente capitale da rischiare. Niente ufficio dove timbrare. Si comincia la sera, senza lasciare quello che hai.
+
+4 serate gratuite su Zoom, 11-14 gennaio. Ti mostro la strada passo dopo passo.
+👉 Iscriviti dal link.</div></div>
+
+<div class="card"><span class="num">P3</span><span class="title">Senza chiedere a nessuno</span> <span class="small">(con hook 4-6, body S3)</span>
+<div class="pt">Il dentista del mercoledì mattina. I figli all'uscita di scuola. La palestra alle 11.
+Senza chiedere il permesso a nessuno. ⏰
+
+Non è una cartolina: è la settimana normale di chi oggi fa questo lavoro.
+
+Il Codice di Fuga · 4 serate live e gratuite · 11-14 gennaio, ore 21:00.
+👉 Il link per il tuo posto è qui sotto.</div></div>
+
+<div class="card"><span class="num">P4</span><span class="title">Partivano da un lavoro come il tuo</span> <span class="small">(con hook 13-15, body S4)</span>
+<div class="pt">Un ex cuoco con 6 figli.
+Una mamma di 2 che non voleva scegliere tra famiglia e lavoro.
+Un ex cameriere che oggi vive e lavora a Madrid.
+
+Partivano da un lavoro come il tuo. Hanno costruito la sera, in parallelo, con qualcuno accanto. ✅
+
+Dall'11 al 14 gennaio ti mostro come, in 4 serate gratuite su Zoom.
+(Risultati di singoli studenti, non una promessa.)
+👉 Iscriviti dal link.</div></div>
+
+<div class="card"><span class="num">P5</span><span class="title">25-45 anni</span> <span class="tag eta">filtro età</span> <span class="small">(con hook 2, 6, 9)</span>
+<div class="pt">Hai tra i 25 e i 45 anni e il cartellino ti va stretto?
+
+Hai davanti la parte più lunga della tua vita lavorativa. Puoi passarla a chiedere permessi, oppure costruire qualcosa in cui il tempo e il guadagno dipendono da te. 🔑
+
+Il Codice di Fuga: 4 serate live e gratuite, 11-14 gennaio alle 21:00 su Zoom.
+👉 Posti limitati, il link è qui sotto.</div></div>
+
+<div class="card"><span class="num">P6</span><span class="title">Niente Lamborghini</span> <span class="small">(con hook 3, 10, 12, qualsiasi body)</span>
+<div class="pt">Niente Lamborghini, niente "guadagna dormendo". 🙅
+
+Solo una competenza vera, che si impara la sera accanto al lavoro che hai e che puoi portarti dove vuoi. Più diventi bravo, più vali.
+
+Samuel Pozzoli · 3.000+ persone formate · 250+ recensioni su Trustpilot.
+4 serate gratuite su Zoom, dall'11 al 14 gennaio.
+👉 Iscriviti dal link.</div></div>
+
+<p class="small" style="margin-top:3em">Controlli fatti su tutto il file: nessuna parola del lavoro nominata col suo nome, niente "convincere", niente trattini lunghi, numeri in lettere nei copioni parlati, nessun prezzo né percorso a pagamento, numeri di Sam solo quelli congelati (3.000+, 700+, 250+, 6+ anni), cifre degli studenti identiche alla landing.</p>
+
+</div>
+</body>
+</html>
